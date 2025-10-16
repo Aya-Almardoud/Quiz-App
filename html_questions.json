@@ -1,0 +1,106 @@
+[
+    {
+     "title": "Which science is dedicated to the study and classification of insects?",
+    "answer-1": "Herpetology",
+     "answer-2": "Entomology",
+     "answer-3": "Ornithology",
+     "answer-4": "Botany",
+     "right-answer": "Entomology"
+    },
+    {
+     "title": "Who is the author famous for the novel 'One Hundred Years of Solitude'?",
+     "answer-1": "Ernest Hemingway",
+     "answer-2": "Albert Camus",
+     "answer-3": "Gabriel García Márquez",
+     "answer-4": "Jorge Luis Borges",
+     "right-answer": "Gabriel García Márquez"
+    },
+    {
+     "title": "Which gas makes up the largest percentage of Earth's atmosphere?",
+     "answer-1": "Nitrogen",
+     "answer-2": "Oxygen",
+     "answer-3": "Carbon Dioxide",
+     "answer-4": "Argon",
+     "right-answer": "Nitrogen"
+    },
+    {
+     "title": "What is the fundamental unit of measurement for electric current?",
+     "answer-1": "Volt",
+     "answer-2": "Watt",
+     "answer-3": "Joule",
+     "answer-4": "Ampere",
+     "right-answer": "Ampere"
+    },
+    {
+     "title": "In which Italian city is the famous 'Trevi Fountain' located?",
+     "answer-1": "Milan",
+     "answer-2": "Florence",
+     "answer-3": "Rome",
+     "answer-4": "Naples",
+     "right-answer": "Rome" 
+    },
+    {
+        "title": "What is the capital city of Japan?",
+        "answer-1": "Tokyo",
+        "answer-2": "Kyoto",
+        "answer-3": "Osaka",
+        "answer-4": "Hiroshima",
+        "right-answer": "Tokyo"
+    },
+    {
+        "title": "Which planet in our solar system is known for its prominent ring system?",
+        "answer-1": "Jupiter",
+        "answer-2": "Mars",
+        "answer-3": "Venus",
+        "answer-4": "Saturn",
+        "right-answer": "Saturn"
+    },
+    {
+        "title": "What is the largest mammal in the world?",
+        "answer-1": "African Elephant",
+        "answer-2": "Blue Whale",
+        "answer-3": "Giraffe",
+        "answer-4": "Hippopotamus",
+        "right-answer": "Blue Whale"
+    },
+    {
+        "title": "Who painted the ceiling of the Sistine Chapel?",
+        "answer-1": "Leonardo da Vinci",
+        "answer-2": "Michelangelo",
+        "answer-3": "Raphael",
+        "answer-4": "Donatello",
+        "right-answer": "Michelangelo"
+    },
+    {
+        "title": "What is the chemical symbol for gold?",
+        "answer-1": "Au",
+        "answer-2": "Ag",
+        "answer-3": "Pb",
+        "answer-4": "Fe",
+        "right-answer": "Au"
+    },
+    {
+        "title": "Which organ in the human body is primarily responsible for detoxification?",
+        "answer-1": "Kidneys",
+        "answer-2": "Lungs",
+        "answer-3": "Heart",
+        "answer-4": "Liver",
+        "right-answer": "Liver"
+    },
+    {
+        "title": "What is the hardest natural substance on Earth?",
+        "answer-1": "Gold",
+        "answer-2": "Iron",
+        "answer-3": "Quartz",
+        "answer-4": "Diamond",
+        "right-answer": "Diamond"
+    },
+    {
+        "title": "Who is known as the 'Father of Modern Physics'?",
+        "answer-1": "Isaac Newton",
+        "answer-2": "Galileo Galilei",
+        "answer-3": "Albert Einstein",
+        "answer-4": "Nikola Tesla",
+        "right-answer": "Albert Einstein"
+    }
+]
